@@ -5,21 +5,21 @@
 class Lagotto < Formula
   desc "Sniff out Go layout smells (Receiver Monolith, Decomposition Theatre, Aggregate Holder, and more)."
   homepage "https://github.com/CaliLuke/lagotto"
-  version "0.2.7"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/CaliLuke/lagotto/releases/download/v0.2.7/lagotto_0.2.7_darwin_amd64.tar.gz"
-      sha256 "394c41f8467f3cf5ea1767b65334e78011ec7dfa3e855d14e332bb009360e952"
+      url "https://github.com/CaliLuke/lagotto/releases/download/v0.3.0/lagotto_0.3.0_darwin_amd64.tar.gz"
+      sha256 "4a9d94157341002bc6e7001d5e23ecffd9c42b4b1cc4c7706b0b7d3526c9e0a3"
 
       define_method(:install) do
         bin.install "lagotto"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/CaliLuke/lagotto/releases/download/v0.2.7/lagotto_0.2.7_darwin_arm64.tar.gz"
-      sha256 "d94241c31a67552c02b6a84d2b66725f4e672dde45950b08273b6f9578a8f705"
+      url "https://github.com/CaliLuke/lagotto/releases/download/v0.3.0/lagotto_0.3.0_darwin_arm64.tar.gz"
+      sha256 "d5e0b9a97026196ee64adbc6a96363ca64af6d868507bca64a4777694e1061a0"
 
       define_method(:install) do
         bin.install "lagotto"
@@ -29,15 +29,15 @@ class Lagotto < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/CaliLuke/lagotto/releases/download/v0.2.7/lagotto_0.2.7_linux_amd64.tar.gz"
-      sha256 "5cb4b70ee828c47e6ecb7666680236af68c6b545d40fa61a953719e6b49ac741"
+      url "https://github.com/CaliLuke/lagotto/releases/download/v0.3.0/lagotto_0.3.0_linux_amd64.tar.gz"
+      sha256 "c738ae1ceacee2cdf153c1bed4fa76f9b55e4e582ae448321cb308c2727ffad3"
       define_method(:install) do
         bin.install "lagotto"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/CaliLuke/lagotto/releases/download/v0.2.7/lagotto_0.2.7_linux_arm64.tar.gz"
-      sha256 "ac0a02b215df1e46c2f4a5009e6c7ffe3edbfc3079ea25621be03accdb5e97ac"
+      url "https://github.com/CaliLuke/lagotto/releases/download/v0.3.0/lagotto_0.3.0_linux_arm64.tar.gz"
+      sha256 "f59c8958f56ec00fb8dadad1a4d679d74ec77d1845f8978d54e0859b33965e6d"
       define_method(:install) do
         bin.install "lagotto"
       end
