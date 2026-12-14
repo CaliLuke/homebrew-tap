@@ -5,28 +5,28 @@
 class GoArgoMcp < Formula
   desc "Lightweight Go MCP server for Argo Workflows"
   homepage "https://github.com/CaliLuke/go-argo-mcp"
-  version "0.3.3"
+  version "0.3.4"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/CaliLuke/go-argo-mcp/releases/download/v0.3.3/go-argo-mcp_Darwin_x86_64.tar.gz"
-      sha256 "0f9831d15b8d9a135605d60331e5fc082f07e5e5300047786d98fd81d0db4d22"
+      url "https://github.com/CaliLuke/go-argo-mcp/releases/download/v0.3.4/go-argo-mcp_Darwin_x86_64.tar.gz"
+      sha256 "c074e221b5d80d0714f6831acfe85dfcde35dea7f92f72d01576815f8e36157c"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/CaliLuke/go-argo-mcp/releases/download/v0.3.3/go-argo-mcp_Darwin_arm64.tar.gz"
-      sha256 "e4438a899c23795daf52cfee3bce0a6b1aef09f4b62045dceb36773fc46c4b4e"
+      url "https://github.com/CaliLuke/go-argo-mcp/releases/download/v0.3.4/go-argo-mcp_Darwin_arm64.tar.gz"
+      sha256 "cc8e4973f200f691123207628241a776496fce898a9fe55eb38898eed2430d72"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/CaliLuke/go-argo-mcp/releases/download/v0.3.3/go-argo-mcp_Linux_x86_64.tar.gz"
-      sha256 "610eb9d8f8016bdd440eb16743f4971a533d4bd925b5383129d21cc8144adb58"
+      url "https://github.com/CaliLuke/go-argo-mcp/releases/download/v0.3.4/go-argo-mcp_Linux_x86_64.tar.gz"
+      sha256 "f6202295767bad72c222ad0e7e30c5159f7582269176fc7f6958c82122dfbb77"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/CaliLuke/go-argo-mcp/releases/download/v0.3.3/go-argo-mcp_Linux_arm64.tar.gz"
-      sha256 "d8d278dc97931f369abaeb72242f02f2d99e736377d0f5f7b1d6e690249136d1"
+      url "https://github.com/CaliLuke/go-argo-mcp/releases/download/v0.3.4/go-argo-mcp_Linux_arm64.tar.gz"
+      sha256 "ff599b2d24c83e2e98f1db3ef03b7ca6baa50ead6f936508a44e42ae592b4a5e"
     end
   end
 
