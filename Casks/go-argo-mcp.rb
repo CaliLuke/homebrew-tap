@@ -5,9 +5,9 @@
 cask "go-argo-mcp" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.3.3"
-  sha256 arm:   "e4438a899c23795daf52cfee3bce0a6b1aef09f4b62045dceb36773fc46c4b4e",
-         intel: "0f9831d15b8d9a135605d60331e5fc082f07e5e5300047786d98fd81d0db4d22"
+  version "0.3.4"
+  sha256 arm:   "cc8e4973f200f691123207628241a776496fce898a9fe55eb38898eed2430d72",
+         intel: "c074e221b5d80d0714f6831acfe85dfcde35dea7f92f72d01576815f8e36157c"
 
   url "https://github.com/CaliLuke/go-argo-mcp/releases/download/v#{version}/go-argo-mcp_Darwin_#{arch}.tar.gz"
   name "go-argo-mcp"
